@@ -1145,6 +1145,8 @@ void Session::update_signals()
 
 				connect(this, SIGNAL(capture_state_changed(int)),
 					signalbase.get(), SLOT(on_capture_state_changed(int)));
+				connect(signalbase.get(), SIGNAL(enabled_changed(bool)),
+					this, SIGNAL(signals_changed()));
 				break;
 
 			case SR_CHANNEL_ANALOG:
@@ -1157,6 +1159,8 @@ void Session::update_signals()
 
 				connect(this, SIGNAL(capture_state_changed(int)),
 					signalbase.get(), SLOT(on_capture_state_changed(int)));
+				connect(signalbase.get(), SIGNAL(enabled_changed(bool)),
+					this, SIGNAL(signals_changed()));
 				break;
 			}
 		}

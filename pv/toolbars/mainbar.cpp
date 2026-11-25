@@ -293,6 +293,12 @@ MainBar::MainBar(Session &session, QWidget *parent, pv::views::trace::View *view
 		this, SLOT(on_device_changed()));
 
 	update_device_list();
+
+	// Connect signal for signal changes
+	connect(&session_, SIGNAL(signals_changed()),
+		this, SLOT(update_sample_count_selector()));
+	connect(&session_, SIGNAL(signals_changed()),
+		this, SLOT(update_sample_rate_selector()));
 }
 
 void MainBar::update_device_list()

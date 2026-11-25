@@ -110,14 +110,15 @@ private:
 
 	void save_selection_to_file();
 
-	void update_sample_rate_selector();
 	void update_sample_rate_selector_value();
-	void update_sample_count_selector();
 	void update_device_config_widgets();
 	void commit_sample_rate();
 	void commit_sample_count();
 
 private Q_SLOTS:
+	void update_sample_rate_selector();
+	void update_sample_count_selector();
+
 	void show_session_error(const QString text, const QString info_text);
 
 	void export_file(shared_ptr<sigrok::OutputFormat> format,
