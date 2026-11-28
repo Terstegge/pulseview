@@ -2,6 +2,7 @@
  * This file is part of the PulseView project.
  *
  * Copyright (C) 2012-2015 Joel Holdsworth <joel@airwebreathe.org.uk>
+ * Modified for picoPULSE++ by Andreas Terstegge <andreas.terstegge@gmail.com>
  *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
