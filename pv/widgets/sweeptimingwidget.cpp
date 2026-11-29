@@ -59,6 +59,11 @@ SweepTimingWidget::SweepTimingWidget(const char *suffix,
 #else
 	layout_.setMargin(0);
 #endif
+
+	list_.setMinimumContentsLength(10);
+	list_.setSizeAdjustPolicy(QComboBox::AdjustToContents);
+	list_.view()->setMinimumWidth(110);
+
 	layout_.addWidget(&list_);
 	layout_.addWidget(&value_);
 
@@ -102,7 +107,7 @@ void SweepTimingWidget::show_list(const uint64_t *vals, size_t count)
 		list_.addItem(QString::fromUtf8(s), QVariant::fromValue(vals[i]));
 		g_free(s);
 	}
-
+	list_.adjustSize();
 	value_.hide();
 	list_.show();
 }

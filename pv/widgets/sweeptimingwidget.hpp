@@ -22,6 +22,7 @@
 
 #include <libsigrok/libsigrok.h>
 
+#include <QAbstractItemView>
 #include <QComboBox>
 #include <QDoubleSpinBox>
 #include <QHBoxLayout>
